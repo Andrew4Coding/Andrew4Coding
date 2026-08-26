@@ -2,12 +2,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=0E75B6&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Andrew+Devito+Aryo+%F0%9F%91%8B;Full+Stack+Software+Engineer;React+Native+%7C+Next.js+%7C+Laravel+%7C+Swift;Building+products+that+scale+and+ship." alt="Typing SVG" />
 
-### 💻 Software Engineer @ Socles · 🍎 Apple Developer Academy Cohort 9 · 🎓 CS @ Universitas Indonesia
+### 💻 Software Engineer
+### 🍎 Apple Developer Academy Cohort 9
+### 🎓 CS @ Universitas Indonesia
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=andrew4coding&label=Profile%20Views&color=0E75B6&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/andrew4coding?style=for-the-badge&color=0E75B6&labelColor=181717" alt="GitHub followers" />
-  <img src="https://img.shields.io/badge/GPA-3.90%2F4.00-0E75B6?style=for-the-badge&labelColor=181717" alt="GPA" />
 </p>
 
 </div>
@@ -16,11 +17,10 @@
 
 ## 👋 About Me
 
-I'm a Computer Science student at **Universitas Indonesia** (GPA 3.90/4.00) currently learning iOS Development & Swift at **Apple Developer Academy @ BINUS**. I build full-stack products end to end — from mobile apps and web platforms to backend services and infrastructure — and enjoy the parts of engineering that touch real users: performance, reliability, and clean architecture.
+I'm a Computer Science student at **Universitas Indonesia** currently learning iOS Development & Swift at **Apple Developer Academy @ BINUS**. I build full-stack products end to end — from mobile apps and web platforms to backend services and infrastructure — and enjoy the parts of engineering that touch real users: performance, reliability, and clean architecture.
 
-- 🔭 Currently building the **Socles** mobile app (React Native + Firebase) and web platform (Next.js) as a part-time Software Engineer
+- 🔭 Currently part of **Socles**
 - 🍎 Learning **iOS development & Swift** at Apple Developer Academy @ BINUS
-- 🧑‍🏫 Teaching Assistant at Fasilkom UI for Advanced Programming, Platform-Based Programming, Database, and Programming Basics
 - 🌱 Currently exploring **Rust, Kubernetes, and observability tooling (Grafana)**
 - 🏆 1st Place @ TECHCOMFEST 2025 · 2nd Place @ FIND IT 2025 (UGM Hackathon)
 - 📫 Reach me at **andrewdevitoaryo@gmail.com**
@@ -53,13 +53,6 @@ I'm a Computer Science student at **Universitas Indonesia** (GPA 3.90/4.00) curr
     <b>PIC of Software Engineering</b><br/>
     COMPFEST · Mar 2024 – Nov 2025<br/>
     <sub>Led COMPFEST 17 website (10,000+ users), managed 20+ repos, revamped certificate generator (12,000+ certs)</sub>
-  </td>
-</tr>
-<tr>
-  <td width="50%" valign="top" colspan="2">
-    <b>Teaching Assistant</b><br/>
-    Faculty of Computer Science, Universitas Indonesia · Jul 2024 – Present<br/>
-    <sub>Advanced Programming · Platform-Based Programming · Database · Programming Basics 1</sub>
   </td>
 </tr>
 </table>
@@ -110,5 +103,3 @@ I'm a Computer Science student at **Universitas Indonesia** (GPA 3.90/4.00) curr
   <a href="https://instagram.com/and_ryo02" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:andrewdevitoaryo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
-<p align="center"><i>Bahasa Indonesia (Native) · English (Professional Working Proficiency)</i></p>
