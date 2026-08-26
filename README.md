@@ -91,16 +91,12 @@ I'm a Computer Science student at **Universitas Indonesia** (GPA 3.90/4.00) curr
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andrew4coding&show_icons=true&theme=tokyonight&hide_border=true&title_color=0E75B6&icon_color=0E75B6" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=andrew4coding&theme=tokyonight&hide_border=true&ring=0E75B6&fire=0E75B6&currStreakLabel=0E75B6" alt="GitHub streak stats" />
+  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=andrew4coding&show_icons=true&theme=tokyonight&hide_border=true&title_color=0E75B6&icon_color=0E75B6" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=andrew4coding&theme=tokyonight&hide_border=true&ring=0E75B6&fire=0E75B6&currStreakLabel=0E75B6" alt="GitHub streak stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrew4coding&layout=compact&theme=tokyonight&hide_border=true&title_color=0E75B6" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andrew4coding&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=0E75B6&line=0E75B6&point=ffffff" width="100%" alt="Contribution activity graph" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=andrew4coding&layout=compact&theme=tokyonight&hide_border=true&title_color=0E75B6" alt="Top languages" />
 </p>
 
 <hr>
