@@ -17,7 +17,7 @@
 
 ## 👋 About Me
 
-I'm a Computer Science student at **Universitas Indonesia** currently learning iOS Development & Swift at **Apple Developer Academy @ BINUS**. I build full-stack products end to end — from mobile apps and web platforms to backend services and infrastructure — and enjoy the parts of engineering that touch real users: performance, reliability, and clean architecture.
+I'm a Computer Science student at **Universitas Indonesia** currently learning iOS Development & Swift at **Apple Developer Academy @ BINUS**. I build full-stack products end to end, from mobile apps and web platforms to backend services and infrastructure, and enjoy the parts of engineering that touch real users: performance, reliability, and clean architecture.
 
 - 🔭 Currently part of **Socles**
 - 🍎 Learning **iOS development & Swift** at Apple Developer Academy @ BINUS
@@ -62,22 +62,35 @@ I'm a Computer Science student at **Universitas Indonesia** currently learning i
 ## ⚔️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,swift,laravel,flutter,django,go,rust,firebase,aws,gcp,docker,kubernetes,grafana,postgres,figma,git&theme=dark" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,svelte,express,nestjs,nodejs,spring,go,rust,django,laravel,swift,flutter&theme=dark" alt="Languages & frameworks" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,firebase,docker,kubernetes,grafana,aws,gcp,vercel,git,figma&theme=dark" alt="Infra & tools" />
 </p>
 
-<p align="center"><b>Mobile:</b> React Native · Expo · Swift · Flutter &nbsp;|&nbsp; <b>Web:</b> Next.js · React · Laravel · Django &nbsp;|&nbsp; <b>Backend/Infra:</b> Spring Boot · Golang · Rust · Docker · Kubernetes · Grafana &nbsp;|&nbsp; <b>Cloud:</b> AWS · GCP · Firebase</p>
+<p align="center">
+<b>Web:</b> Next.js · React · React Router · Svelte · Nest.js · Hono · Express &nbsp;|&nbsp;
+<b>Mobile:</b> React Native · Swift · Flutter &nbsp;|&nbsp;
+<b>Backend:</b> Spring Boot · Golang · Rust · Django · Laravel &nbsp;|&nbsp;
+<b>Data:</b> PostgreSQL · Prisma · Firebase &nbsp;|&nbsp;
+<b>DevOps/Cloud:</b> Docker · Kubernetes · Grafana · AWS · GCP · Vercel
+</p>
+
+<h3 align="center">🧠 Beyond the Code</h3>
+<p align="center">Project Management · Critical Thinking · Time Management · Teamwork</p>
 
 <hr>
 
 ## 🏆 Selected Projects
 
-| Project | Stack | Description |
+| Project | Stack | Impact |
 |---|---|---|
-| **Socles** | React Native, Firebase, Next.js | Mobile app + web platform for a social connection product |
-| **Rizzserve** | Spring Boot (Java), Rust, Kubernetes, Grafana | Microservices-based restaurant ordering system with full observability |
-| **Eduvate** | — | Accessible LMS for blind/visually impaired users with AI voice-command navigation — 🥈 2nd Place, FIND IT 2025 (UGM) |
-| **Economic Space Platform** | Laravel, Filament | Core web app & admin dashboard for a tutoring/mentorship platform |
-| **COMPFEST 17 Website** | — | Main event website serving 10,000+ users |
+| [**COMPFEST 17 Main Website**](https://compfest.id) | React Router, Nest, Hono, Go Fiber, Prisma, AWS, Fly.io | 2,000+ total users, 500+ daily visits · managed 20+ repos & CI/CD · maintained AWS infra (S3, SES) |
+| [**Indonesia Model United Nations**](https://indonesiamun.org) | Next.js, Framer, Prisma, Google API, Vercel | Launched full IMUN 2025 site · delegate registration system with 200+ registrations · Google Sheets API integration |
+| [**Open House Fasilkom UI 2024**](https://github.com/OH-Fasilkom-UI/oh24-frontend) | Next.js, Framer, Refine, Hono, Prisma, Google API | 1,200+ participants registered · built admin site with Google auth · PM & full-stack developer |
+| [**Eduvate LMS**](https://github.com/Andrew4Coding/eduvate-fe) | Next.js, Framer, Nest, GPT API, Prisma, Google TTS | 🥈 2nd place, FIND IT! Hackathon 2025 (UGM) · accessible LMS for visually impaired students with voice-command navigation |
+| [**RizzServe**](https://rizzserve.site) | Spring Boot, Next.js, Rust (Rocket), Kubernetes, Grafana | 5 microservices on Kubernetes · 100 req/s at ~40ms avg response · full Grafana observability |
+| **Economic Space Platform** | Laravel, Filament | Core web app & admin dashboard for a tutoring/mentorship platform, IDR 11M+ in sessions sold |
 
 <hr>
 
@@ -85,7 +98,6 @@ I'm a Computer Science student at **Universitas Indonesia** currently learning i
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=andrew4coding&show_icons=true&theme=tokyonight&hide_border=true&title_color=0E75B6&icon_color=0E75B6" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=andrew4coding&theme=tokyonight&hide_border=true&ring=0E75B6&fire=0E75B6&currStreakLabel=0E75B6" alt="GitHub streak stats" />
 </p>
 
 <p align="center">
