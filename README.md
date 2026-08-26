@@ -21,7 +21,7 @@ I'm a Computer Science student at **Universitas Indonesia** currently learning i
 
 - 🔭 Currently part of **Socles**
 - 🍎 Learning **iOS development & Swift** at Apple Developer Academy @ BINUS
-- 🌱 Currently exploring **Rust, Kubernetes, and observability tooling (Grafana)**
+- 🌱 Currently exploring **Agentic AI, Kubernetes, and Grafana**
 - 🏆 1st Place @ TECHCOMFEST 2025 · 2nd Place @ FIND IT 2025 (UGM Hackathon)
 - 📫 Reach me at **andrewdevitoaryo@gmail.com**
 - 🌐 Portfolio: [andrewaryo.com](https://andrewaryo.com)
