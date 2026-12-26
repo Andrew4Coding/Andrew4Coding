@@ -1,0 +1,138 @@
+{
+ "cloudflare": {
+  "title": "Cloudflare",
+  "hex": "#F38020"
+ },
+ "django": {
+  "title": "Django",
+  "hex": "#092E20"
+ },
+ "docker": {
+  "title": "Docker",
+  "hex": "#6172FF"
+ },
+ "fastlane": {
+  "title": "Fastlane",
+  "hex": "#00F200"
+ },
+ "firebase": {
+  "title": "Firebase",
+  "hex": "#DD2C00"
+ },
+ "flutter": {
+  "title": "Flutter",
+  "hex": "#02569B"
+ },
+ "flydotio": {
+  "title": "Fly.io",
+  "hex": "#24175B"
+ },
+ "git": {
+  "title": "Git",
+  "hex": "#F03C2E"
+ },
+ "go": {
+  "title": "Go",
+  "hex": "#00ADD8"
+ },
+ "googlecloud": {
+  "title": "Google Cloud",
+  "hex": "#4285F4"
+ },
+ "grafana": {
+  "title": "Grafana",
+  "hex": "#F46800"
+ },
+ "hono": {
+  "title": "Hono",
+  "hex": "#E36002"
+ },
+ "k6": {
+  "title": "k6",
+  "hex": "#7D64FF"
+ },
+ "kubernetes": {
+  "title": "Kubernetes",
+  "hex": "#326CE5"
+ },
+ "laravel": {
+  "title": "Laravel",
+  "hex": "#FF2D20"
+ },
+ "mqtt": {
+  "title": "MQTT",
+  "hex": "#660066"
+ },
+ "nestjs": {
+  "title": "NestJS",
+  "hex": "#E0234E"
+ },
+ "nextdotjs": {
+  "title": "Next.js",
+  "hex": "#000000"
+ },
+ "nuxt": {
+  "title": "Nuxt",
+  "hex": "#00DC82"
+ },
+ "opencv": {
+  "title": "OpenCV",
+  "hex": "#5C3EE8"
+ },
+ "postgresql": {
+  "title": "PostgreSQL",
+  "hex": "#4169E1"
+ },
+ "prisma": {
+  "title": "Prisma",
+  "hex": "#2D3748"
+ },
+ "python": {
+  "title": "Python",
+  "hex": "#3776AB"
+ },
+ "react": {
+  "title": "React",
+  "hex": "#61DAFB"
+ },
+ "reactrouter": {
+  "title": "React Router",
+  "hex": "#CA4245"
+ },
+ "redis": {
+  "title": "Redis",
+  "hex": "#FF4438"
+ },
+ "rust": {
+  "title": "Rust",
+  "hex": "#000000"
+ },
+ "scikitlearn": {
+  "title": "scikit-learn",
+  "hex": "#F7931E"
+ },
+ "springboot": {
+  "title": "Spring Boot",
+  "hex": "#6DB33F"
+ },
+ "svelte": {
+  "title": "Svelte",
+  "hex": "#FF3E00"
+ },
+ "swift": {
+  "title": "Swift",
+  "hex": "#F05138"
+ },
+ "typescript": {
+  "title": "TypeScript",
+  "hex": "#3178C6"
+ },
+ "vercel": {
+  "title": "Vercel",
+  "hex": "#000000"
+ },
+ "xcode": {
+  "title": "Xcode",
+  "hex": "#147EFB"
+ }
+}
